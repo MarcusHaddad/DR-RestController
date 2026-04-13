@@ -1,0 +1,6 @@
+@DRRest_HostAddress = http://localhost:5226
+
+GET {{DRRest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
